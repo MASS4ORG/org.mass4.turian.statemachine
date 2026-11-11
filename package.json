@@ -1,0 +1,35 @@
+{
+  "id": "org.mass4.turian.statemachine",
+  "version": "0.1.0",
+  "displayName": "State Machine",
+  "description": "Designer-authored state machine graphs: named states, timed transitions and signal assets.",
+  "author": "MASS4",
+  "license": "MPL-2.0",
+  "categories": ["turian:gameplay"],
+  "keywords": ["state-machine", "fsm", "graph", "ai"],
+  "presentation": {
+    "images": [
+      { "path": "cover.png", "caption": "State Machine: Named states, timed transitions and signals" }
+    ]
+  },
+  "dependencies": {
+    "org.mass4.turian.graph": "^1.4.0"
+  },
+  "roles": {
+    "source": "Brick~/Source",
+    "tests": "Brick~/Tests",
+    "precast": "Brick~/Precast",
+    "bake": "Brick~/Bake"
+  },
+  "exclude": [
+    "Brick~/Tests",
+    ".github",
+    ".gitignore",
+    ".local",
+    ".script-*.py",
+    ".script-*.cs",
+    ".script-*.sh",
+    ".script-*.ps1"
+  ],
+  "bake": "auto"
+}

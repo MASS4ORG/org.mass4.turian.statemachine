@@ -1,0 +1,19 @@
+{
+  "__TypeId": "ca028d68-85a9-5f3d-ad2f-c54db757d6fa",
+  "Name": "Turian.Editor.StateMachine",
+  "RootNamespace": "Turian.Editor.StateMachine",
+  "Id": "7c1d9b52-64a8-4f0e-9a37-2b5e8d0f4c19",
+  "EditorOnly": true,
+  "AllowUnsafeCode": false,
+  "References": [
+    {
+      "AssetId": "a4e617bf-d328-4a22-824b-2a71ab781699"
+    },
+    {
+      "AssetId": "089c6135-a59a-414f-ac09-0317e111db46"
+    },
+    {
+      "AssetId": "e5e51ecd-ad69-4423-95ad-eff04d0c6698"
+    }
+  ]
+}
