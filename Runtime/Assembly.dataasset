@@ -4,5 +4,10 @@
   "RootNamespace": "Turian.Engine.StateMachine",
   "Id": "e5e51ecd-ad69-4423-95ad-eff04d0c6698",
   "EditorOnly": false,
-  "AllowUnsafeCode": false
+  "AllowUnsafeCode": false,
+  "References": [
+    {
+      "AssetId": "a4e617bf-d328-4a22-824b-2a71ab781699"
+    }
+  ]
 }
