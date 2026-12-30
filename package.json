@@ -13,7 +13,7 @@
     ]
   },
   "dependencies": {
-    "org.mass4.turian.graph": "^1.4.0"
+    "org.mass4.turian.graph": "^2.0.0"
   },
   "roles": {
     "source": "Brick~/Source",
