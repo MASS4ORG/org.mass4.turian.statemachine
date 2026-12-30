@@ -32,7 +32,7 @@ public static class StateMachinePanelSections
     public static void Label(Gui gui, string text)
     {
         ArgumentNullException.ThrowIfNull(gui);
-        gui.DrawText(text, ThemeTokens.Current.Text(12), ThemeTokens.Current.Ink, centerInRect: false);
+        gui.DrawText(text, color: ThemeTokens.Current.Ink, centerInRect: false);
     }
 
     internal static bool Draw(Gui gui, GraphWorkspaceDocument document, GraphDocumentView view, GraphNode node)
