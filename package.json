@@ -1,6 +1,6 @@
 {
   "id": "org.mass4.turian.statemachine",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "displayName": "State Machine",
   "description": "Designer-authored state machine graphs: named states, timed transitions and signal assets.",
   "author": "MASS4",
